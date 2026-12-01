@@ -1,0 +1,39 @@
+images {
+  image: "/art/background.png"
+}
+images {
+  image: "/art/car_player.png"
+}
+images {
+  image: "/art/car_rival.png"
+}
+images {
+  image: "/art/balloon.png"
+}
+images {
+  image: "/art/balloon_gold.png"
+}
+images {
+  image: "/art/cone.png"
+}
+images {
+  image: "/art/crate.png"
+}
+images {
+  image: "/art/cart.png"
+}
+images {
+  image: "/art/puddle.png"
+}
+images {
+  image: "/art/fan.png"
+}
+images {
+  image: "/art/star.png"
+}
+images {
+  image: "/art/lock.png"
+}
+images {
+  image: "/art/particle.png"
+}
