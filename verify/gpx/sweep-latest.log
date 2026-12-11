@@ -1,0 +1,15 @@
+boot screen=title
+WIN  L1 cheers=1410 rival=1050 balloons=19/19 crashes=0 near=4 missionok=1 stars=3 10s
+WIN  L2 cheers=1470 rival=1159 balloons=21/21 crashes=0 near=8 missionok=1 stars=3 13s
+WIN  L3 cheers=1325 rival=1268 balloons=23/26 crashes=1 near=5 missionok=0 stars=3 17s
+WIN  L4 cheers=1830 rival=1583 balloons=27/28 crashes=0 near=12 missionok=1 stars=3 16s
+WIN  L5 cheers=2400 rival=1860 balloons=27/31 crashes=0 near=10 missionok=1 stars=3 15s
+WIN  L6 cheers=2245 rival=1933 balloons=35/36 crashes=0 near=13 missionok=1 stars=3 19s
+WIN  L7 cheers=2665 rival=2305 balloons=38/40 crashes=0 near=11 missionok=1 stars=3 18s
+WIN  L8 cheers=2990 rival=2536 balloons=41/42 crashes=0 near=16 missionok=1 stars=3 16s
+WIN  L9 cheers=3175 rival=2562 balloons=45/48 crashes=0 near=15 missionok=1 stars=3 18s
+WIN  L10 cheers=3665 rival=3014 balloons=44/49 crashes=0 near=16 missionok=1 stars=3 15s
+WIN  L11 cheers=4690 rival=3257 balloons=50/54 crashes=0 near=26 missionok=1 stars=3 15s
+WIN  L12 cheers=4790 rival=3506 balloons=59/64 crashes=0 near=16 missionok=1 stars=3 16s
+
+SWEEP: 12/12 levels won by autoplay

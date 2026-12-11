@@ -1,0 +1,307 @@
+[
+  {
+    "name": "page loads, title state reported",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"dist\":\"0\",\"target\":\"0\",\"cheers\":\"0\",\"rival\":\"0\",\"balloons\":\"0\",\"totalbal\":\"0\",\"crashes\":\"0\",\"lane\":\"0\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"\"}"
+  },
+  {
+    "name": "canvas non-blank (title screenshot, distinct colors)",
+    "ok": true,
+    "detail": "distinct=501"
+  },
+  {
+    "name": "GamePix SDK loads (window.GamePix object)",
+    "ok": true,
+    "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\"}"
+  },
+  {
+    "name": "GamePix lifecycle/ads/events API present",
+    "ok": true,
+    "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\"}"
+  },
+  {
+    "name": "GamePix loaded() reported from Lua at title",
+    "ok": true,
+    "detail": "flag=1"
+  },
+  {
+    "name": "no GameDistribution residue in page (GD_OPTIONS/gdsdk absent)",
+    "ok": true,
+    "detail": "{\"gdOptions\":\"undefined\",\"gdsdk\":\"undefined\"}"
+  },
+  {
+    "name": "HOW TO PLAY opens overlay (screen stays title)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"dist\":\"0\",\"target\":\"0\",\"cheers\":\"0\",\"rival\":\"0\",\"balloons\":\"0\",\"totalbal\":\"0\",\"crashes\":\"0\",\"lane\":\"0\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"1\",\"endp\":\"-\",\"dbg\":\"hit:4,ovl:false\"}"
+  },
+  {
+    "name": "GOT IT closes how-to overlay",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"dist\":\"0\",\"target\":\"0\",\"cheers\":\"0\",\"rival\":\"0\",\"balloons\":\"0\",\"totalbal\":\"0\",\"crashes\":\"0\",\"lane\":\"0\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:6,ovl:true\"}"
+  },
+  {
+    "name": "PLAY starts level 1",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"1\",\"dist\":\"0\",\"target\":\"400\",\"cheers\":\"0\",\"rival\":\"0\",\"balloons\":\"0\",\"totalbal\":\"19\",\"crashes\":\"0\",\"lane\":\"2\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"1\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Collect 12 balloons\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "pre-roll interstitial pauses then resumes",
+    "ok": true,
+    "detail": "sawPause=true unpaused=true"
+  },
+  {
+    "name": "GamePix gameStart() reported from Lua on level start",
+    "ok": true,
+    "detail": "flag=1"
+  },
+  {
+    "name": "level 1 street is 400m with balloons to collect",
+    "ok": true,
+    "detail": "target=400 totalbal=19 lane=2"
+  },
+  {
+    "name": "rival favour grows during the run",
+    "ok": true,
+    "detail": "rival=24"
+  },
+  {
+    "name": "W switches lane up (lane 2 -> 1)",
+    "ok": true,
+    "detail": "lane=1"
+  },
+  {
+    "name": "S switches lane down (lane 1 -> 2)",
+    "ok": true,
+    "detail": "lane=2"
+  },
+  {
+    "name": "Space makes the car jump (jump height > 20)",
+    "ok": true,
+    "detail": "jump=35"
+  },
+  {
+    "name": "on-screen JUMP button jumps the car",
+    "ok": true,
+    "detail": "jump=35"
+  },
+  {
+    "name": "autoplay turns on",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"1\",\"dist\":\"186\",\"target\":\"400\",\"cheers\":\"580\",\"rival\":\"489\",\"balloons\":\"7\",\"totalbal\":\"19\",\"crashes\":\"0\",\"lane\":\"3\",\"jump\":\"0\",\"near\":\"2\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Collect 12 balloons\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"jump:entry,scr:play,pau:false,over:false\"}"
+  },
+  {
+    "name": "balloon collected by the bot (balloons >= 1, cheers > 0)",
+    "ok": true,
+    "detail": "balloons=7 cheers=580"
+  },
+  {
+    "name": "near-miss / stylish cheers earned (near >= 1)",
+    "ok": true,
+    "detail": "near=4 cheers=1060"
+  },
+  {
+    "name": "level 1 won by autoplay (crowd verdict, cheers > rival)",
+    "ok": true,
+    "detail": "screen=win cheers=1310 rival=1051 balloons=17 crashes=0 2s"
+  },
+  {
+    "name": "level 1 score above 400",
+    "ok": true,
+    "detail": "cheers=1310"
+  },
+  {
+    "name": "level 1 mission reported complete",
+    "ok": true,
+    "detail": "mission=Collect 12 balloons missionok=1"
+  },
+  {
+    "name": "level 1 won with at least 2 stars",
+    "ok": true,
+    "detail": "stars=3 cheers=1310"
+  },
+  {
+    "name": "NEXT LEVEL starts level 2",
+    "ok": true,
+    "detail": "level=2 totalbal=21"
+  },
+  {
+    "name": "level-complete interstitial pauses then resumes (L1->L2)",
+    "ok": true,
+    "detail": "sawPause=true unpaused=true"
+  },
+  {
+    "name": "MENU returns to title (from level 2)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"2\",\"endless\":\"0\",\"wave\":\"1\",\"dist\":\"3\",\"target\":\"455\",\"cheers\":\"0\",\"rival\":\"9\",\"balloons\":\"0\",\"totalbal\":\"21\",\"crashes\":\"0\",\"lane\":\"2\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Score 900 cheers or more\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "level 12 loads for the lose test",
+    "ok": true,
+    "detail": "level=12 target=1005 totalbal=64"
+  },
+  {
+    "name": "X latches the bot hold (hold=1)",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"1\",\"dist\":\"23\",\"target\":\"1005\",\"cheers\":\"0\",\"rival\":\"82\",\"balloons\":\"0\",\"totalbal\":\"64\",\"crashes\":\"0\",\"lane\":\"2\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"1\",\"mission\":\"Collect 28 balloons\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hold:true\"}"
+  },
+  {
+    "name": "car drops to lane 3 before the hold run",
+    "ok": true,
+    "detail": "lane=3"
+  },
+  {
+    "name": "lose path: crowd verdict fails the level (cheers < rival, crashes >= 1)",
+    "ok": true,
+    "detail": "screen=lose cheers=405 rival=4439 crashes=6 balloons=14"
+  },
+  {
+    "name": "crash hands cheers to the rival (rival far ahead of cheers)",
+    "ok": true,
+    "detail": "rival=4439 cheers=405"
+  },
+  {
+    "name": "TRY AGAIN restarts level 12",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"1\",\"dist\":\"497\",\"target\":\"1005\",\"cheers\":\"2505\",\"rival\":\"1736\",\"balloons\":\"28\",\"totalbal\":\"64\",\"crashes\":\"0\",\"lane\":\"2\",\"jump\":\"0\",\"near\":\"7\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Collect 28 balloons\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:6,ovl:true\"}"
+  },
+  {
+    "name": "MENU returns to title (after lose test)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"1\",\"dist\":\"556\",\"target\":\"1005\",\"cheers\":\"2670\",\"rival\":\"1942\",\"balloons\":\"31\",\"totalbal\":\"64\",\"crashes\":\"0\",\"lane\":\"1\",\"jump\":\"0\",\"near\":\"8\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Collect 28 balloons\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "autoplay off before endless",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"1\",\"dist\":\"556\",\"target\":\"1005\",\"cheers\":\"2670\",\"rival\":\"1942\",\"balloons\":\"31\",\"totalbal\":\"64\",\"crashes\":\"0\",\"lane\":\"1\",\"jump\":\"0\",\"near\":\"8\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Collect 28 balloons\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "endless mode starts",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"1\",\"dist\":\"9\",\"target\":\"320\",\"cheers\":\"0\",\"rival\":\"27\",\"balloons\":\"0\",\"totalbal\":\"15\",\"crashes\":\"0\",\"lane\":\"2\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Collect 12 balloons\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:3,ovl:false\"}"
+  },
+  {
+    "name": "endless street 1 won by autoplay",
+    "ok": true,
+    "detail": "cheers=1175 rival=891 wave=1"
+  },
+  {
+    "name": "NEXT STREET starts endless street 2",
+    "ok": true,
+    "detail": "wave=2"
+  },
+  {
+    "name": "endless level-complete interstitial pauses then resumes",
+    "ok": true,
+    "detail": "sawPause=true unpaused=true"
+  },
+  {
+    "name": "pause key pauses in endless",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"2\",\"dist\":\"1\",\"target\":\"340\",\"cheers\":\"0\",\"rival\":\"5\",\"balloons\":\"0\",\"totalbal\":\"16\",\"crashes\":\"0\",\"lane\":\"2\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"1\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Finish with no crashes\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"1\",\"endp\":\"-\",\"dbg\":\"hit:6,ovl:true\"}"
+  },
+  {
+    "name": "pause key resumes in endless",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"2\",\"dist\":\"4\",\"target\":\"340\",\"cheers\":\"0\",\"rival\":\"14\",\"balloons\":\"0\",\"totalbal\":\"16\",\"crashes\":\"0\",\"lane\":\"2\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Finish with no crashes\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:6,ovl:true\"}"
+  },
+  {
+    "name": "mute toggle flips muted state",
+    "ok": true,
+    "detail": "muted 0 -> 1"
+  },
+  {
+    "name": "X latches the bot hold in endless",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"2\",\"dist\":\"11\",\"target\":\"340\",\"cheers\":\"0\",\"rival\":\"33\",\"balloons\":\"0\",\"totalbal\":\"16\",\"crashes\":\"0\",\"lane\":\"2\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"hold\":\"1\",\"mission\":\"Finish with no crashes\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hold:true\"}"
+  },
+  {
+    "name": "endless run ends after 3 crashes (run-over panel)",
+    "ok": true,
+    "detail": "screen=lose crashes=3 endp=-"
+  },
+  {
+    "name": "back to title after endless",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"2\",\"dist\":\"239\",\"target\":\"340\",\"cheers\":\"0\",\"rival\":\"1077\",\"balloons\":\"3\",\"totalbal\":\"16\",\"crashes\":\"3\",\"lane\":\"3\",\"jump\":\"0\",\"near\":\"2\",\"slow\":\"1\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Finish with no crashes\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"1\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"miss\"}"
+  },
+  {
+    "name": "U unlock: level 5 loads and plays",
+    "ok": true,
+    "detail": "level=5 target=620 mission=Score 1300 cheers or more"
+  },
+  {
+    "name": "level 5 won by autoplay",
+    "ok": true,
+    "detail": "cheers=2400 rival=1861 balloons=27 crashes=0"
+  },
+  {
+    "name": "win panel LEVELS opens level select",
+    "ok": true,
+    "detail": "{\"screen\":\"levels\",\"level\":\"5\",\"endless\":\"0\",\"wave\":\"2\",\"dist\":\"620\",\"target\":\"620\",\"cheers\":\"2400\",\"rival\":\"1861\",\"balloons\":\"27\",\"totalbal\":\"31\",\"crashes\":\"0\",\"lane\":\"3\",\"jump\":\"0\",\"near\":\"10\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Score 1300 cheers or more\",\"missionok\":\"1\",\"stars\":\"3\",\"over\":\"1\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:8,ovl:true\"}"
+  },
+  {
+    "name": "level select BACK returns to title",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"5\",\"endless\":\"0\",\"wave\":\"2\",\"dist\":\"620\",\"target\":\"620\",\"cheers\":\"2400\",\"rival\":\"1861\",\"balloons\":\"27\",\"totalbal\":\"31\",\"crashes\":\"0\",\"lane\":\"3\",\"jump\":\"0\",\"near\":\"10\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Score 1300 cheers or more\",\"missionok\":\"1\",\"stars\":\"3\",\"over\":\"1\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:13,ovl:false\"}"
+  },
+  {
+    "name": "autoplay off before level 8 test",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"5\",\"endless\":\"0\",\"wave\":\"2\",\"dist\":\"620\",\"target\":\"620\",\"cheers\":\"2400\",\"rival\":\"1861\",\"balloons\":\"27\",\"totalbal\":\"31\",\"crashes\":\"0\",\"lane\":\"3\",\"jump\":\"0\",\"near\":\"10\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Score 1300 cheers or more\",\"missionok\":\"1\",\"stars\":\"3\",\"over\":\"1\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:13,ovl:false\"}"
+  },
+  {
+    "name": "U unlock: level 8 loads and plays",
+    "ok": true,
+    "detail": "level=8 target=785"
+  },
+  {
+    "name": "manual lane switch works on level 8 (bot off)",
+    "ok": true,
+    "detail": "lane 2 -> 1"
+  },
+  {
+    "name": "U unlock: level 12 loads and plays",
+    "ok": true,
+    "detail": "level=12 target=1005 mission=Collect 28 balloons"
+  },
+  {
+    "name": "autoplay on before level 12",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"2\",\"dist\":\"193\",\"target\":\"1005\",\"cheers\":\"845\",\"rival\":\"674\",\"balloons\":\"10\",\"totalbal\":\"64\",\"crashes\":\"0\",\"lane\":\"3\",\"jump\":\"58\",\"near\":\"3\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Collect 28 balloons\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:12,ovl:nil\"}"
+  },
+  {
+    "name": "level 12 won by autoplay",
+    "ok": true,
+    "detail": "cheers=4790 rival=3506 balloons=59 crashes=0 near=16"
+  },
+  {
+    "name": "win panel LEVELS opens level select (L12)",
+    "ok": true,
+    "detail": "{\"screen\":\"levels\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"2\",\"dist\":\"1005\",\"target\":\"1005\",\"cheers\":\"4790\",\"rival\":\"3506\",\"balloons\":\"59\",\"totalbal\":\"64\",\"crashes\":\"0\",\"lane\":\"1\",\"jump\":\"0\",\"near\":\"16\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Collect 28 balloons\",\"missionok\":\"1\",\"stars\":\"3\",\"over\":\"1\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:7,ovl:true\"}"
+  },
+  {
+    "name": "level select BACK returns to title (L12)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"2\",\"dist\":\"1005\",\"target\":\"1005\",\"cheers\":\"4790\",\"rival\":\"3506\",\"balloons\":\"59\",\"totalbal\":\"64\",\"crashes\":\"0\",\"lane\":\"1\",\"jump\":\"0\",\"near\":\"16\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Collect 28 balloons\",\"missionok\":\"1\",\"stars\":\"3\",\"over\":\"1\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:13,ovl:false\"}"
+  },
+  {
+    "name": "mute toggle flips muted state on title",
+    "ok": true,
+    "detail": "muted 1 -> 0"
+  },
+  {
+    "name": "save/load: title returns after reload with persisted muted state",
+    "ok": true,
+    "detail": "screen=title muted 1 -> 1"
+  },
+  {
+    "name": "GamePix loaded() reported again after reload",
+    "ok": true,
+    "detail": "flag=1"
+  },
+  {
+    "name": "no page/console errors (excluding GamePix SDK network noise)",
+    "ok": true,
+    "detail": ""
+  }
+]
